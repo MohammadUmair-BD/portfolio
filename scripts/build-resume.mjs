@@ -1,5 +1,10 @@
-// Builds public/<resumeFile>.pdf from data/profile.json using a locally installed Edge or Chrome.
-// Usage: npm run resume:pdf
+// Builds public/<resumeFile>.pdf from data/profile.json using a locally installed Chrome or Edge.
+// Usage: npm run resume:pdf -- --overwrite
+//
+// Since Nov 2026 the published PDF is Umair's own hand-made resume (it has a detailed
+// Family Brawl section this generator doesn't produce), so this refuses to replace it
+// unless --overwrite is passed. To publish a new resume, copy the new PDF over
+// public/Muhammad_Umair_Resume.pdf instead.
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -8,6 +13,14 @@ import { pathToFileURL } from "node:url";
 
 const root = resolve(import.meta.dirname, "..");
 const p = JSON.parse(readFileSync(join(root, "data/profile.json"), "utf8"));
+
+if (!process.argv.includes("--overwrite")) {
+  console.error(
+    "Not generating: public/Muhammad_Umair_Resume.pdf is your hand-made resume and would be replaced.\n" +
+      "To publish a new resume, copy the PDF over that file. To regenerate from profile.json anyway: npm run resume:pdf -- --overwrite",
+  );
+  process.exit(1);
+}
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const month = (ym) => (ym ? `${MONTHS[Number(ym.split("-")[1]) - 1]} ${ym.split("-")[0]}` : "Present");

@@ -77,6 +77,12 @@
       "level": null
     },
     {
+      "name": "JavaScript",
+      "category": "frontend",
+      "level": null,
+      "note": "vanilla"
+    },
+    {
       "name": "HTML5",
       "category": "frontend",
       "level": null
@@ -97,9 +103,15 @@
       "level": null
     },
     {
-      "name": "DOM manipulation",
+      "name": "HTML5 Canvas",
       "category": "frontend",
       "level": null
+    },
+    {
+      "name": "Three.js",
+      "category": "frontend",
+      "level": null,
+      "note": "WebGL"
     },
     {
       "name": "WordPress/Elementor",
@@ -127,6 +139,16 @@
       "level": null
     },
     {
+      "name": "Cloudflare Workers",
+      "category": "tools",
+      "level": null
+    },
+    {
+      "name": "Playwright",
+      "category": "tools",
+      "level": null
+    },
+    {
       "name": "Solidity",
       "category": "other",
       "level": null,
@@ -137,6 +159,11 @@
       "category": "other",
       "level": null,
       "note": "admin panels"
+    },
+    {
+      "name": "Web Audio API",
+      "category": "other",
+      "level": null
     },
     {
       "name": "Vue.js",
@@ -336,6 +363,22 @@
         "Ajax"
       ],
       "url": "https://ukaam.com/",
+      "repo": "",
+      "image": ""
+    },
+    {
+      "title": "Family Brawl",
+      "kind": "personal",
+      "description": "Browser-based 2D fighting game with 3D cinematic ultimates: 5 hero classes, AI opponents with escalating difficulty and boss fights, and 1v1, 1v3 and 1v5 gauntlet modes. A single-file vanilla JavaScript app with a 60 fps fixed-timestep loop, characters drawn procedurally on HTML5 Canvas, Three.js cinematics for 10 ultimate moves, and all music and sound synthesized with the Web Audio API. Includes an NPC creator that turns photos of friends into opponents, touch controls for phones, and security hardening (CSP, Subresource Integrity, EXIF/GPS stripping). Built with an AI pair programmer (Claude), with me directing the game design, features and deployment.",
+      "tech": [
+        "JavaScript",
+        "HTML5 Canvas",
+        "Three.js",
+        "Web Audio API",
+        "Cloudflare Workers",
+        "Playwright"
+      ],
+      "url": "https://familybrawl.brawlzone.workers.dev",
       "repo": "",
       "image": ""
     },

@@ -101,10 +101,22 @@ describe("answers come from data", () => {
     expect(ask("any python experience").text).toContain("Voice Assistant");
   });
 
-  it("points to related skills instead of claiming JavaScript", () => {
-    const r = ask("does he know javascript");
+  it("points to related skills instead of claiming an unlisted one", () => {
+    const r = ask("does he know postgres");
     expect(r.text).toContain("isn't listed by name");
-    expect(r.text).toContain("React");
+    expect(r.text).toContain("MySQL");
+  });
+
+  it("knows the skills and project added in the Nov 2026 resume", () => {
+    expect(ask("does he know javascript").text).toMatch(/^Yes. Umair has worked with JavaScript/);
+    for (const q of ["any three.js experience?", "does he know webgl", "playwright?", "web audio api experience"]) {
+      expect(ask(q).text, q).toMatch(/^Yes./);
+    }
+    expect(ask("does he know threejs").text).toContain("Family Brawl");
+    const game = ask("tell me about family brawl");
+    expect(game.intent).toBe("project_detail");
+    expect(game.links).toContainEqual({ label: "Live site", href: "https://familybrawl.brawlzone.workers.dev" });
+    expect(ask("what are his top three skills").intent).toBe("skills_overview");
   });
 
   it("reports no current role once the last job has ended", () => {

@@ -73,10 +73,24 @@ export const SKILL_ALIASES: Record<string, string> = {
   "system design": "System Design",
   "system designs": "System Design",
   python: "Python",
-
-  // Not in the profile (recognised so the cat can say so honestly)
   js: "JavaScript",
   javascript: "JavaScript",
+  "vanilla js": "JavaScript",
+  canvas: "HTML5 Canvas",
+  "html5 canvas": "HTML5 Canvas",
+  "html canvas": "HTML5 Canvas",
+  "three.js": "Three.js",
+  threejs: "Three.js",
+  webgl: "Three.js",
+  "3d": "Three.js",
+  cloudflare: "Cloudflare Workers",
+  "cloudflare workers": "Cloudflare Workers",
+  playwright: "Playwright",
+  "e2e testing": "Playwright",
+  "web audio": "Web Audio API",
+  "web audio api": "Web Audio API",
+
+  // Not in the profile (recognised so the cat can say so honestly)
   postgres: "PostgreSQL",
   postgresql: "PostgreSQL",
   mongo: "MongoDB",

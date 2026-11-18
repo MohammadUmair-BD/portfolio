@@ -4,7 +4,6 @@
  * Every value here must be a skill that exists in data/profile.json.
  */
 export const RELATED_SKILLS: Record<string, string[]> = {
-  JavaScript: ["React", "jQuery", "Ajax", "DOM manipulation", "TypeScript", "Node.js"],
   PostgreSQL: ["MySQL"],
   "Tailwind CSS": ["CSS3"],
   Bootstrap: ["CSS3"],

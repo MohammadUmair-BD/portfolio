@@ -23,7 +23,7 @@ npm run dev                  # http://localhost:3000
 | `npm run build` / `npm start` | Production build and server |
 | `npm test` | Chat matcher and API tests (Vitest) |
 | `npm run lint` | ESLint |
-| `npm run resume:pdf` | Regenerates `public/Muhammad_Umair_Resume.pdf` from the profile data (needs Edge or Chrome installed; set `BROWSER_PATH` if it isn't found) |
+| `npm run resume:pdf -- --overwrite` | Regenerates `public/Muhammad_Umair_Resume.pdf` from the profile data, **replacing the hand-made resume** (needs Chrome or Edge; set `BROWSER_PATH` if it isn't found). Without `--overwrite` it refuses. |
 
 ## Deploy to Vercel
 
@@ -35,10 +35,10 @@ npm run dev                  # http://localhost:3000
 
 ## Updating your resume data (re-import)
 
-All site content, the chat answers and the PDF come from **`data/profile.json`**. Nothing is hard-coded elsewhere.
+All site content and the chat answers come from **`data/profile.json`**. Nothing is hard-coded elsewhere. The downloadable PDF is your own resume file, kept separately.
 
 1. Edit `data/profile.json`, for example a new job, project or skill. Dates use `YYYY-MM`, and `"end": null` means a current job.
-2. Run `npm run resume:pdf` so the downloadable PDF matches.
+2. If your resume changed, copy the new PDF over `public/Muhammad_Umair_Resume.pdf`. Keep the site data and the PDF saying the same things.
 3. Run `npm test`, then commit and push.
 
 Useful switches inside `profile.json`:
