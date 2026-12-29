@@ -4,7 +4,7 @@
   "location": "Peshawar, Pakistan",
   "email": "mohammadumaiir22@gmail.com",
   "phone": "+92 316-8080190",
-  "summary": "Laravel developer who's shipped production systems for UAE healthcare, hospitality, trading, and interior-design clients — from zero to live in weeks, not quarters. Backend-strong (APIs, SOLID architecture, MySQL), frontend-capable across React/Inertia.js and HTML5/CSS3/Ajax, and currently closing the gap into Vue.js/Angular through applied, AI-assisted builds.",
+  "summary": "Full-stack developer with 5+ years of web experience, including 3+ years building Laravel REST APIs and web platforms, with client systems for UAE healthcare, hospitality, trading and interior-design businesses. Strong in PHP, MySQL, Filament and SOLID architecture, with React/Inertia.js on the front end. Hands-on with caching, Docker, Cloudflare R2 storage and writing test cases for bug fixes.",
   "links": {
     "linkedin": "https://www.linkedin.com/in/umairkhan3",
     "github": "",
@@ -62,9 +62,29 @@
       "level": "Intermediate"
     },
     {
+      "name": "Query optimization",
+      "category": "database",
+      "level": null
+    },
+    {
+      "name": "Indexing",
+      "category": "database",
+      "level": null
+    },
+    {
+      "name": "Caching",
+      "category": "database",
+      "level": null
+    },
+    {
       "name": "Firebase",
       "category": "database",
       "level": "Intermediate"
+    },
+    {
+      "name": "Cloudflare R2",
+      "category": "database",
+      "level": null
     },
     {
       "name": "React",
@@ -145,6 +165,11 @@
     },
     {
       "name": "Playwright",
+      "category": "tools",
+      "level": null
+    },
+    {
+      "name": "Test cases for bug fixes",
       "category": "tools",
       "level": null
     },
@@ -237,9 +262,10 @@
       "end": "2026-01",
       "location": "Karachi, Pakistan",
       "highlights": [
-        "Delivered five production client platforms for UAE-based clients spanning healthcare, hospitality, trading, and interior design: three as Laravel + Filament back ends with React/Inertia.js front ends (Doctors For You, Emkaan, Al-Sadi Group), and two as WordPress/Elementor sites (Oilly Hair Care Salon, Altura) — enabling non-technical staff to manage day-to-day operations independently.",
+        "Delivered five production client platforms for UAE-based clients spanning healthcare, hospitality, trading, and interior design: three as Laravel + Filament back ends with React/Inertia.js front ends (Doctors For You, Emkaan, Al-Sadi Group), and two as WordPress/Elementor sites (Oilly Hair Care Salon, Altura).",
         "Replaced manual, spreadsheet-based operations with custom Filament workflows for the Laravel-based client platforms, cutting routine admin tasks from hours to minutes per day.",
-        "Maintained and updated multiple live WordPress/Elementor sites using HTML5 and CSS3, delivering responsive layout changes on tight client turnaround windows while coordinating requirements directly with stakeholders."
+        "Maintained and updated live WordPress/Elementor sites with HTML5 and CSS3, delivering responsive layout changes on tight client turnarounds.",
+        "Coordinated requirements directly with stakeholders and enabled non-technical staff to manage day-to-day operations independently."
       ],
       "tech": [
         "Laravel",
@@ -261,7 +287,8 @@
         "Increased application performance by 40% on the Banibanna platform, measured by reduced page load times under production traffic, by optimizing backend logic and database queries.",
         "Raised user satisfaction by 25% on the Ukaam platform, as measured by client feedback scores, by redesigning the interface using HTML5, CSS3, and Ajax-driven dynamic profile updates.",
         "Achieved a 95% real-time message delivery rate by integrating Firebase Cloud Messaging for push notifications, enabling instant user-facing alerts.",
-        "Built a full-cycle matrimonial web platform in Laravel, integrating secure Gmail-based authentication and Ajax for live profile updates, collaborating directly with the product team over a two-year engagement to translate requirements into shipped features."
+        "Built a Laravel matrimonial platform end to end with Gmail-based authentication and live profile updates.",
+        "Collaborated directly with the product team to turn requirements into shipped features."
       ],
       "tech": [
         "Laravel",
@@ -269,6 +296,19 @@
         "CSS3",
         "Ajax",
         "Firebase"
+      ]
+    },
+    {
+      "company": "Velosi Asset Integrity Limited",
+      "role": "WordPress Developer",
+      "start": "2021-07",
+      "end": "2023-06",
+      "location": "Remote",
+      "highlights": [
+        "Updated and changed pages on the company website through the WordPress admin panel."
+      ],
+      "tech": [
+        "WordPress"
       ]
     }
   ],
